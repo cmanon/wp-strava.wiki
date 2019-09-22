@@ -1,1 +1,1 @@
-Welcome to the wp-strava wiki!
+* [Upgrade from 1.x to 2.0](https://github.com/cmanon/wp-strava/wiki/2.0-Upgrade)
